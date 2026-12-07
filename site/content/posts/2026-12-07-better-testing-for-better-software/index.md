@@ -12,6 +12,10 @@ tags:
   - Ubuntu
   - Canonical
 layout: post
+cover: cover.webp
+coverAlt: |
+  A spring divider on a worn metal disc beside a vernier caliper,
+  two micrometers, and a brass-handled scriber.
 ---
 
 > This article was originally posted [on the Ubuntu Discourse](https://discourse.ubuntu.com/t/better-testing-for-better-software/92889), and is reposted here. I welcome comments and further discussion in that thread.
