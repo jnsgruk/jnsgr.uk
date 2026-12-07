@@ -9,6 +9,8 @@ tags:
   - Testing
   - Distributed Systems
   - AI
+  - Ubuntu
+  - Canonical
 layout: post
 ---
 
