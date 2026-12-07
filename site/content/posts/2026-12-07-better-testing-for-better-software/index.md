@@ -1,8 +1,9 @@
 ---
-title: "A contemporary view on testing"
+title: "Better testing for better software"
 summary: |
-  How property-based testing, deterministic simulation, model-based testing,
-  and formal proofs can help us build better software with agents.
+  In recent months I've been preoccupied with software testing. I've spoken about this at internal Canonical events, and more recently in public at the Ubuntu Summit. The basis of my preoccupation is that despite the billions of lines of testing code that exists, many new bugs are found every day.
+
+  Despite early indications, I think there is an increasing movement toward very rigorous engineering with agents, and I believe that more rigorous testing methodologies will be foundational in getting us there.
 tags:
   - Blog
   - Testing
