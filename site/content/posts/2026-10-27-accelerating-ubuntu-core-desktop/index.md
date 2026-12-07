@@ -22,6 +22,8 @@ coverAlt: |
   A night time, time lapse scene of a busy, fast road.
 ---
 
+> This article was originally posted [on the Ubuntu Discourse](https://discourse.ubuntu.com/t/accelerating-ubuntu-core-desktop/90547), and is reposted here. I welcome comments and further discussion in that thread.
+
 Ubuntu Core Desktop is Canonical's (currently unreleased) immutable and attestable Linux desktop. It represents the most fundamental shift in Ubuntu's desktop architecture to date, and will mature into the default experience for Ubuntu Desktop over time.
 
 Ubuntu Core is Canonical's "immutable Linux" distribution, and has been deployed in numerous commercial IoT, embedded and robotics platforms for almost ten years. Canonical [announced](https://www.youtube.com/watch?v=ahWrhnjjYDk) a developer preview of Core Desktop in 2023, but the project has since been dormant. I'm thrilled to announce that the development of Ubuntu Core Desktop has restarted with a dedicated, cross-functional team working toward three well-defined initial use cases.
