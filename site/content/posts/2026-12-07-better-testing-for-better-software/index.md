@@ -14,6 +14,8 @@ tags:
 layout: post
 ---
 
+> This article was originally posted [on the Ubuntu Discourse](https://discourse.ubuntu.com/t/better-testing-for-better-software/92889), and is reposted here. I welcome comments and further discussion in that thread.
+
 ## Better testing for better software
 
 In recent months I've been preoccupied with software testing. I've spoken about this at internal Canonical events, and more recently in public at the Ubuntu Summit. The basis of my preoccupation is that despite the billions of lines of testing code that exists, many new bugs are found every day.
