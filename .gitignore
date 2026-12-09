@@ -5,5 +5,5 @@ site/public/
 .hugo_build.lock
 .workshop.lock
 node_modules/
-build/
+.cloudflare/
 .wrangler/

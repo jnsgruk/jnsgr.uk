@@ -15,7 +15,7 @@ workshop launch
 # For an existing environment after pulling these changes:
 workshop refresh
 
-# Install dependencies, check images, build Hugo, and validate with Wrangler:
+# Install dependencies, check images, build Hugo, and validate with cf:
 workshop run -- check
 
 # Hugo development server, exposed on localhost:1313:
@@ -45,8 +45,8 @@ npm run preview
 `npm run build` renders production assets into `public/`, with the canonical URL
 `https://jnsgr.uk`. It regenerates image resources to avoid stale fingerprinted
 output and uses the Git commit timestamp as Hugo's build clock.
-`npm run check` checks the image policy, builds the site, and performs a Wrangler
-deployment dry run. Wrangler 4.162.0 and its dependencies are locked in npm.
+`npm run check` checks the image policy, builds the site, and performs a Cloudflare
+CLI (`cf`) deployment dry run. `cf` uses Wrangler internally to package the assets.
 
 ## Publishing
 
@@ -57,7 +57,7 @@ Worker. Set the repository variable `CLOUDFLARE_ACCOUNT_ID` and secret
 
 To publish locally with both variables exported, run the self-contained action.
 It installs dependencies, checks images, builds the site, and dry-runs the
-deployment before publishing:
+deployment before publishing the same build output:
 
 ```shell
 workshop run --env CLOUDFLARE_API_TOKEN --env CLOUDFLARE_ACCOUNT_ID -- deploy
